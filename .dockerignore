@@ -1,0 +1,16 @@
+# Loại bỏ các thư mục và tệp không cần thiết khỏi Docker build context
+.git
+.gitignore
+.gradle
+build
+out
+bin
+*.md
+*.log
+.env
+.env.*
+.idea
+*.iml
+.vscode
+docker-compose*.yml
+Dockerfile
